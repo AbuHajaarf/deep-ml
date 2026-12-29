@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:43:00.213Z",
+  "generated_at": "2026-12-29T21:21:34.203Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -403,6 +403,19 @@
       "path": "math/0017-covariance-and-correlation",
       "first_solved_at": "2026-12-27T21:42:59.245Z",
       "last_pushed_at": "2026-12-27T21:42:59.245Z"
+    },
+    "problem:195": {
+      "kind": "problem",
+      "id": "195",
+      "title": "Matrix Determinant & Trace",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/195",
+      "path": "problems/0195-matrix-determinant-trace",
+      "first_solved_at": "2026-12-29T21:21:30.582Z",
+      "last_pushed_at": "2026-12-29T21:21:30.582Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
